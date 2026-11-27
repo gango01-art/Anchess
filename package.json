@@ -1,0 +1,32 @@
+{
+  "name": "anchess",
+  "version": "1.0.0",
+  "description": "Anime chess with asymmetric powers",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "dev:online": "npm run build && wrangler dev --port 8787",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gango01-art/Anchess.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/gango01-art/Anchess/issues"
+  },
+  "homepage": "https://github.com/gango01-art/Anchess#readme",
+  "dependencies": {
+    "@fontsource-variable/onest": "^5.3.1",
+    "chess.js": "^1.4.0",
+    "lucide-static": "^1.82.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0",
+    "wrangler": "^4.169.0"
+  },
+  "private": true
+}
